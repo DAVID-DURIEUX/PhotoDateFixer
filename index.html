@@ -1,90 +1,196 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Politique de Confidentialité | Privacy Policy</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-            background: #f4f4f9;
-            color: #333;
-        }
-        header {
-            background: #6c63ff;
-            color: white;
-            padding: 10px 20px;
-            text-align: center;
-        }
-        h1, h2 {
-            color: #6c63ff;
-        }
-        .container {
-            max-width: 800px;
-            margin: 20px auto;
-            padding: 20px;
-            background: white;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-        }
-        footer {
-            text-align: center;
-            padding: 10px 0;
-            background: #6c63ff;
-            color: white;
-            position: fixed;
-            bottom: 0;
-            width: 100%;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhotoDateFixer - Politique de confidentialité | Privacy Policy</title>
+<style>
+  :root { --ink: #0f1a2b; --blue: #3d8bff; --orange: #ff8a2a; --text: #1d2633; --muted: #5b6b80; --line: #e2e8f0; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; color: var(--text); background: #f6f8fb; }
+  header { background: var(--ink); color: #fff; padding: 20px 16px; }
+  header h1 { margin: 0 auto; max-width: 760px; font-size: 1.3rem; }
+  nav { max-width: 760px; margin: 12px auto 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  nav a { color: #fff; text-decoration: none; border: 1px solid rgba(255,255,255,.35); border-radius: 8px; padding: 4px 10px; font-size: .9rem; }
+  nav a:hover, nav a:focus { border-color: var(--orange); }
+  main { max-width: 760px; margin: 0 auto; padding: 8px 16px 48px; }
+  section { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 4px 20px 16px; margin-top: 20px; }
+  h2 { color: var(--ink); font-size: 1.25rem; }
+  h3 { font-size: 1rem; margin-bottom: 4px; }
+  p, li { color: var(--text); }
+  .date { color: var(--muted); font-size: .9rem; }
+  a { color: var(--blue); }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 24px 16px; }
+</style>
 </head>
 <body>
-    <header>
-        <h1 id="title">Privacy Policy</h1>
-    </header>
-    <div class="container">
-        <div id="content">
-            <!-- Content will load here based on the browser's language -->
-        </div>
-    </div>
-    <footer>
-        &copy; 2024 Photo Date Fixer | All Rights Reserved
-    </footer>
+<header>
+  <h1>PhotoDateFixer</h1>
+  <nav>
+    <a href="#fr" hreflang="fr">Français</a>
+    <a href="#en" hreflang="en">English</a>
+    <a href="#es" hreflang="es">Español</a>
+    <a href="#pt" hreflang="pt">Português</a>
+    <a href="#de" hreflang="de">Deutsch</a>
+    <a href="#it" hreflang="it">Italiano</a>
+  </nav>
+</header>
+<main>
 
-    <script>
-        const privacyContent = {
-            "fr": `
-                <h2>Politique de Confidentialité</h2>
-                <p>Cette politique de confidentialité s’applique à l’application <strong>Photo Date Fixer</strong> (ci-après dénommée "Application") développée par DURIEUX.</p>
-                <p><strong>Collecte de données :</strong> L'Application ne collecte aucune donnée personnelle ou technique. Toutes les fonctionnalités s'exécutent localement sur votre appareil.</p>
-                <p><strong>Responsabilité :</strong> Le Fournisseur n'est pas responsable des problèmes causés par l'utilisation de l'Application (ex. perte de données, incompatibilités).</p>
-                <p><strong>Mises à jour :</strong> L’Application peut être mise à jour à tout moment. Les utilisateurs doivent accepter les mises à jour pour continuer à l'utiliser.</p>
-                <p>Pour toute question, contactez-nous à : <a href="mailto:dd77400@free.fr">dd77400@free.fr</a>.</p>
-            `,
-            "en": `
-                <h2>Privacy Policy</h2>
-                <p>This privacy policy applies to the <strong>Photo Date Fixer</strong> application (hereinafter referred to as "Application") developed by [Service Provider].</p>
-                <p><strong>Data Collection:</strong> The Application does not collect any personal or technical data. All functionalities are performed locally on your device.</p>
-                <p><strong>Liability:</strong> The Service Provider is not responsible for issues caused by using the Application (e.g., data loss, incompatibilities).</p>
-                <p><strong>Updates:</strong> The Application may be updated at any time. Users must accept updates to continue using the Application.</p>
-                <p>For questions, contact us at: <a href="mailto:dd77400@free.fr">dd77400@free.fr</a>.</p>
-            `
-        };
+<section id="fr" lang="fr">
+  <h2>Politique de confidentialité</h2>
+  <p class="date">En vigueur au 11 octobre 2026</p>
+  <p>Cette politique s'applique à l'application Android <strong>PhotoDateFixer</strong>, développée par DURIEUX (ci-après « le développeur »).</p>
+  <h3>Vos photos et vidéos restent sur votre téléphone</h3>
+  <p>L'application lit la date de vos photos et vidéos (métadonnées EXIF, date d'enregistrement des vidéos, nom du fichier) et modifie la date des fichiers que vous choisissez de corriger. Tout ce traitement se fait sur votre appareil : aucune photo, vidéo ou information sur vos fichiers n'est envoyée au développeur ni à un tiers.</p>
+  <p>L'autorisation « Accès à tous les fichiers » sert uniquement à lire ces dates et à modifier la date des fichiers. Elle n'est utilisée à aucune autre fin.</p>
+  <h3>Données enregistrées sur l'appareil</h3>
+  <p>Vos réglages (écart ignoré, sous-dossiers, langue) et le nombre de fichiers corrigés dans la journée (version gratuite) sont enregistrés uniquement sur votre appareil. Ils sont supprimés avec l'application.</p>
+  <h3>Publicité (version gratuite)</h3>
+  <p>La version gratuite affiche des publicités fournies par Google AdMob. Pour afficher et mesurer ces publicités, Google peut collecter des informations comme l'identifiant publicitaire de votre appareil, votre adresse IP, des informations sur l'appareil et vos interactions avec les annonces. Dans l'Espace économique européen, au Royaume-Uni et en Suisse, votre consentement est demandé avant l'utilisation de ces données à des fins publicitaires ; vous pouvez le modifier à tout moment dans <em>Paramètres → Confidentialité des publicités</em>. Vous pouvez aussi réinitialiser ou supprimer votre identifiant publicitaire dans les réglages d'Android. Voir <a href="https://policies.google.com/technologies/partner-sites">comment Google utilise ces données</a> et la <a href="https://policies.google.com/privacy">politique de confidentialité de Google</a>.</p>
+  <p>La version complète n'affiche aucune publicité et ne charge pas le service publicitaire.</p>
+  <h3>Achat de la version complète</h3>
+  <p>L'achat est traité par Google Play. Le développeur ne reçoit jamais vos informations de paiement ; l'application demande seulement à Google Play si la version complète a été achetée avec votre compte.</p>
+  <h3>Ce que le développeur ne fait pas</h3>
+  <p>Le développeur ne collecte aucune donnée personnelle, n'utilise aucun outil de statistiques ou de suivi, ne demande la création d'aucun compte et ne vend aucune donnée.</p>
+  <h3>Enfants</h3>
+  <p>L'application ne s'adresse pas aux enfants de moins de 13 ans.</p>
+  <h3>Responsabilité</h3>
+  <p>L'application est fournie telle quelle. Testez-la sur quelques photos avant une correction en masse : le développeur n'est pas responsable d'une perte de données ou d'un effet involontaire sur vos fichiers.</p>
+  <h3>Modifications et contact</h3>
+  <p>Cette politique peut être mise à jour ; la date en tête de page indique la dernière version. Pour toute question : <a href="mailto:dd77400@free.fr">dd77400@free.fr</a>.</p>
+</section>
 
-        // Detect browser language
-        const userLang = navigator.language || navigator.userLanguage;
-        const contentDiv = document.getElementById("content");
-        const title = document.getElementById("title");
+<section id="en" lang="en">
+  <h2>Privacy Policy</h2>
+  <p class="date">Effective October 11, 2026</p>
+  <p>This policy applies to the Android app <strong>PhotoDateFixer</strong>, developed by DURIEUX (the "developer").</p>
+  <h3>Your photos and videos stay on your phone</h3>
+  <p>The app reads the date of your photos and videos (EXIF metadata, video recording date, file name) and changes the date of the files you choose to fix. All of this happens on your device: no photo, video or information about your files is sent to the developer or to any third party.</p>
+  <p>The "All files access" permission is used only to read these dates and change file dates. It is not used for any other purpose.</p>
+  <h3>Data stored on the device</h3>
+  <p>Your settings (ignored offset, subfolders, language) and the number of files fixed during the day (free version) are stored only on your device. They are deleted with the app.</p>
+  <h3>Advertising (free version)</h3>
+  <p>The free version shows ads provided by Google AdMob. To show and measure these ads, Google may collect information such as your device's advertising ID, your IP address, device information and your interactions with ads. In the European Economic Area, the United Kingdom and Switzerland, your consent is requested before this data is used for advertising; you can change it at any time in <em>Settings → Ad privacy</em>. You can also reset or delete your advertising ID in Android settings. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses this data</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <p>The full version shows no ads and does not load the advertising service.</p>
+  <h3>Full version purchase</h3>
+  <p>The purchase is handled by Google Play. The developer never receives your payment information; the app only asks Google Play whether the full version was purchased with your account.</p>
+  <h3>What the developer does not do</h3>
+  <p>The developer does not collect any personal data, uses no analytics or tracking tools, requires no account and sells no data.</p>
+  <h3>Children</h3>
+  <p>The app is not directed to children under 13.</p>
+  <h3>Liability</h3>
+  <p>The app is provided as-is. Test it on a few photos before a batch correction: the developer is not liable for any data loss or unintended effect on your files.</p>
+  <h3>Changes and contact</h3>
+  <p>This policy may be updated; the date at the top shows the latest version. Questions: <a href="mailto:dd77400@free.fr">dd77400@free.fr</a>.</p>
+</section>
 
-        if (userLang.startsWith("fr")) {
-            contentDiv.innerHTML = privacyContent["fr"];
-            title.textContent = "Politique de Confidentialité";
-        } else {
-            contentDiv.innerHTML = privacyContent["en"];
-        }
-    </script>
+<section id="es" lang="es">
+  <h2>Política de privacidad</h2>
+  <p class="date">Vigente desde el 11 de octubre de 2026</p>
+  <p>Esta política se aplica a la aplicación Android <strong>PhotoDateFixer</strong>, desarrollada por DURIEUX (el «desarrollador»).</p>
+  <h3>Tus fotos y vídeos se quedan en tu teléfono</h3>
+  <p>La aplicación lee la fecha de tus fotos y vídeos (metadatos EXIF, fecha de grabación de los vídeos, nombre del archivo) y cambia la fecha de los archivos que decides corregir. Todo se hace en tu dispositivo: ninguna foto, vídeo ni información sobre tus archivos se envía al desarrollador ni a terceros.</p>
+  <p>El permiso «Acceso a todos los archivos» solo sirve para leer estas fechas y cambiar la fecha de los archivos. No se usa para ningún otro fin.</p>
+  <h3>Datos guardados en el dispositivo</h3>
+  <p>Tus ajustes (desfase ignorado, subcarpetas, idioma) y el número de archivos corregidos en el día (versión gratuita) se guardan solo en tu dispositivo. Se eliminan con la aplicación.</p>
+  <h3>Publicidad (versión gratuita)</h3>
+  <p>La versión gratuita muestra anuncios de Google AdMob. Para mostrar y medir estos anuncios, Google puede recopilar información como el identificador de publicidad de tu dispositivo, tu dirección IP, información del dispositivo y tus interacciones con los anuncios. En el Espacio Económico Europeo, el Reino Unido y Suiza se te pide el consentimiento antes de usar estos datos con fines publicitarios; puedes cambiarlo en cualquier momento en <em>Ajustes → Privacidad de los anuncios</em>. También puedes restablecer o eliminar tu identificador de publicidad en los ajustes de Android. Consulta <a href="https://policies.google.com/technologies/partner-sites">cómo usa Google estos datos</a> y la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>.</p>
+  <p>La versión completa no muestra publicidad ni carga el servicio publicitario.</p>
+  <h3>Compra de la versión completa</h3>
+  <p>La compra la gestiona Google Play. El desarrollador nunca recibe tus datos de pago; la aplicación solo pregunta a Google Play si la versión completa se compró con tu cuenta.</p>
+  <h3>Lo que el desarrollador no hace</h3>
+  <p>El desarrollador no recopila datos personales, no usa herramientas de estadísticas ni de seguimiento, no exige crear una cuenta y no vende datos.</p>
+  <h3>Niños</h3>
+  <p>La aplicación no está dirigida a menores de 13 años.</p>
+  <h3>Responsabilidad</h3>
+  <p>La aplicación se proporciona tal cual. Pruébala con unas pocas fotos antes de una corrección masiva: el desarrollador no es responsable de pérdidas de datos ni de efectos involuntarios en tus archivos.</p>
+  <h3>Cambios y contacto</h3>
+  <p>Esta política puede actualizarse; la fecha del encabezado indica la última versión. Consultas: <a href="mailto:dd77400@free.fr">dd77400@free.fr</a>.</p>
+</section>
+
+<section id="pt" lang="pt">
+  <h2>Política de privacidade</h2>
+  <p class="date">Em vigor desde 11 de outubro de 2026</p>
+  <p>Esta política se aplica ao app Android <strong>PhotoDateFixer</strong>, desenvolvido por DURIEUX (o "desenvolvedor").</p>
+  <h3>Suas fotos e vídeos ficam no seu celular</h3>
+  <p>O app lê a data das suas fotos e vídeos (metadados EXIF, data de gravação dos vídeos, nome do arquivo) e altera a data dos arquivos que você escolhe corrigir. Tudo acontece no seu aparelho: nenhuma foto, vídeo ou informação sobre seus arquivos é enviada ao desenvolvedor ou a terceiros.</p>
+  <p>A permissão "Acesso a todos os arquivos" serve apenas para ler essas datas e alterar a data dos arquivos. Ela não é usada para nenhum outro fim.</p>
+  <h3>Dados salvos no aparelho</h3>
+  <p>Suas configurações (diferença ignorada, subpastas, idioma) e o número de arquivos corrigidos no dia (versão gratuita) ficam salvos apenas no seu aparelho. Eles são apagados junto com o app.</p>
+  <h3>Publicidade (versão gratuita)</h3>
+  <p>A versão gratuita exibe anúncios do Google AdMob. Para exibir e medir esses anúncios, o Google pode coletar informações como o ID de publicidade do aparelho, seu endereço IP, informações do aparelho e suas interações com os anúncios. No Espaço Econômico Europeu, no Reino Unido e na Suíça, seu consentimento é solicitado antes do uso desses dados para publicidade; você pode alterá-lo a qualquer momento em <em>Configurações → Privacidade dos anúncios</em>. Você também pode redefinir ou excluir seu ID de publicidade nas configurações do Android. Veja <a href="https://policies.google.com/technologies/partner-sites">como o Google usa esses dados</a> e a <a href="https://policies.google.com/privacy">política de privacidade do Google</a>.</p>
+  <p>A versão completa não exibe anúncios e não carrega o serviço de publicidade.</p>
+  <h3>Compra da versão completa</h3>
+  <p>A compra é processada pelo Google Play. O desenvolvedor nunca recebe seus dados de pagamento; o app apenas pergunta ao Google Play se a versão completa foi comprada com a sua conta.</p>
+  <h3>O que o desenvolvedor não faz</h3>
+  <p>O desenvolvedor não coleta dados pessoais, não usa ferramentas de estatísticas ou rastreamento, não exige criação de conta e não vende dados.</p>
+  <h3>Crianças</h3>
+  <p>O app não é destinado a menores de 13 anos.</p>
+  <h3>Responsabilidade</h3>
+  <p>O app é fornecido no estado em que se encontra. Teste com algumas fotos antes de uma correção em massa: o desenvolvedor não é responsável por perda de dados ou efeitos indesejados nos seus arquivos.</p>
+  <h3>Alterações e contato</h3>
+  <p>Esta política pode ser atualizada; a data no topo indica a versão mais recente. Dúvidas: <a href="mailto:dd77400@free.fr">dd77400@free.fr</a>.</p>
+</section>
+
+<section id="de" lang="de">
+  <h2>Datenschutzerklärung</h2>
+  <p class="date">Gültig ab 11. Oktober 2026</p>
+  <p>Diese Erklärung gilt für die Android-App <strong>PhotoDateFixer</strong>, entwickelt von DURIEUX (der „Entwickler“).</p>
+  <h3>Ihre Fotos und Videos bleiben auf Ihrem Handy</h3>
+  <p>Die App liest das Datum Ihrer Fotos und Videos (EXIF-Metadaten, Aufnahmedatum von Videos, Dateiname) und ändert das Datum der Dateien, die Sie korrigieren möchten. Alles geschieht auf Ihrem Gerät: Keine Fotos, Videos oder Informationen über Ihre Dateien werden an den Entwickler oder Dritte übermittelt.</p>
+  <p>Die Berechtigung „Zugriff auf alle Dateien“ dient ausschließlich dazu, diese Daten zu lesen und das Datum der Dateien zu ändern. Sie wird für keinen anderen Zweck verwendet.</p>
+  <h3>Auf dem Gerät gespeicherte Daten</h3>
+  <p>Ihre Einstellungen (ignorierte Abweichung, Unterordner, Sprache) und die Zahl der heute korrigierten Dateien (Gratisversion) werden nur auf Ihrem Gerät gespeichert. Sie werden mit der App gelöscht.</p>
+  <h3>Werbung (Gratisversion)</h3>
+  <p>Die Gratisversion zeigt Werbung von Google AdMob. Um diese Anzeigen auszuliefern und zu messen, kann Google Informationen wie die Werbe-ID Ihres Geräts, Ihre IP-Adresse, Geräteinformationen und Ihre Interaktionen mit Anzeigen erfassen. Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz wird vor der Nutzung dieser Daten zu Werbezwecken Ihre Einwilligung eingeholt; Sie können sie jederzeit unter <em>Einstellungen → Datenschutz bei Werbung</em> ändern. Ihre Werbe-ID können Sie außerdem in den Android-Einstellungen zurücksetzen oder löschen. Siehe <a href="https://policies.google.com/technologies/partner-sites">wie Google diese Daten verwendet</a> und die <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</p>
+  <p>Die Vollversion zeigt keine Werbung und lädt den Werbedienst nicht.</p>
+  <h3>Kauf der Vollversion</h3>
+  <p>Der Kauf wird über Google Play abgewickelt. Der Entwickler erhält niemals Ihre Zahlungsdaten; die App fragt bei Google Play nur ab, ob die Vollversion mit Ihrem Konto gekauft wurde.</p>
+  <h3>Was der Entwickler nicht tut</h3>
+  <p>Der Entwickler erhebt keine personenbezogenen Daten, verwendet keine Statistik- oder Tracking-Werkzeuge, verlangt kein Konto und verkauft keine Daten.</p>
+  <h3>Kinder</h3>
+  <p>Die App richtet sich nicht an Kinder unter 13 Jahren.</p>
+  <h3>Haftung</h3>
+  <p>Die App wird ohne Gewähr bereitgestellt. Testen Sie sie vor einer Massenkorrektur mit ein paar Fotos: Der Entwickler haftet nicht für Datenverluste oder unbeabsichtigte Auswirkungen auf Ihre Dateien.</p>
+  <h3>Änderungen und Kontakt</h3>
+  <p>Diese Erklärung kann aktualisiert werden; das Datum oben zeigt die aktuelle Fassung. Fragen: <a href="mailto:dd77400@free.fr">dd77400@free.fr</a>.</p>
+</section>
+
+<section id="it" lang="it">
+  <h2>Informativa sulla privacy</h2>
+  <p class="date">In vigore dall'11 ottobre 2026</p>
+  <p>Questa informativa si applica all'app Android <strong>PhotoDateFixer</strong>, sviluppata da DURIEUX (lo "sviluppatore").</p>
+  <h3>Le tue foto e i tuoi video restano sul telefono</h3>
+  <p>L'app legge la data delle tue foto e dei tuoi video (metadati EXIF, data di registrazione dei video, nome del file) e modifica la data dei file che scegli di correggere. Tutto avviene sul tuo dispositivo: nessuna foto, video o informazione sui tuoi file viene inviata allo sviluppatore o a terzi.</p>
+  <p>L'autorizzazione "Accesso a tutti i file" serve solo a leggere queste date e a modificare la data dei file. Non viene usata per nessun altro scopo.</p>
+  <h3>Dati salvati sul dispositivo</h3>
+  <p>Le tue impostazioni (scarto ignorato, sottocartelle, lingua) e il numero di file corretti nella giornata (versione gratuita) sono salvati solo sul tuo dispositivo. Vengono eliminati insieme all'app.</p>
+  <h3>Pubblicità (versione gratuita)</h3>
+  <p>La versione gratuita mostra annunci forniti da Google AdMob. Per mostrare e misurare questi annunci, Google può raccogliere informazioni come l'ID pubblicità del dispositivo, il tuo indirizzo IP, informazioni sul dispositivo e le tue interazioni con gli annunci. Nello Spazio economico europeo, nel Regno Unito e in Svizzera ti viene chiesto il consenso prima di usare questi dati a fini pubblicitari; puoi modificarlo in qualsiasi momento in <em>Impostazioni → Privacy degli annunci</em>. Puoi anche reimpostare o eliminare l'ID pubblicità nelle impostazioni di Android. Vedi <a href="https://policies.google.com/technologies/partner-sites">come Google usa questi dati</a> e le <a href="https://policies.google.com/privacy">norme sulla privacy di Google</a>.</p>
+  <p>La versione completa non mostra annunci e non carica il servizio pubblicitario.</p>
+  <h3>Acquisto della versione completa</h3>
+  <p>L'acquisto è gestito da Google Play. Lo sviluppatore non riceve mai i tuoi dati di pagamento; l'app chiede soltanto a Google Play se la versione completa è stata acquistata con il tuo account.</p>
+  <h3>Cosa non fa lo sviluppatore</h3>
+  <p>Lo sviluppatore non raccoglie dati personali, non usa strumenti di statistica o di tracciamento, non richiede alcun account e non vende dati.</p>
+  <h3>Minori</h3>
+  <p>L'app non è destinata ai minori di 13 anni.</p>
+  <h3>Responsabilità</h3>
+  <p>L'app è fornita così com'è. Provala su qualche foto prima di una correzione di massa: lo sviluppatore non è responsabile di perdite di dati o effetti indesiderati sui tuoi file.</p>
+  <h3>Modifiche e contatti</h3>
+  <p>Questa informativa può essere aggiornata; la data in alto indica l'ultima versione. Domande: <a href="mailto:dd77400@free.fr">dd77400@free.fr</a>.</p>
+</section>
+
+</main>
+<footer>© 2024-2026 PhotoDateFixer</footer>
+<script>
+  // Sans script, les 6 langues restent lisibles. Avec, la langue du navigateur passe en premier.
+  (function () {
+    if (location.hash) return;
+    var lang = (navigator.language || "en").slice(0, 2);
+    var section = document.getElementById(lang);
+    var main = document.querySelector("main");
+    if (section && main && section !== main.firstElementChild) main.insertBefore(section, main.firstElementChild);
+  })();
+</script>
 </body>
 </html>
