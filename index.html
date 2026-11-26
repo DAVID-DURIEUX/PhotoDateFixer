@@ -5,21 +5,89 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PhotoDateFixer - Politique de confidentialité | Privacy Policy</title>
 <style>
-  :root { --ink: #0f1a2b; --blue: #3d8bff; --orange: #ff8a2a; --text: #1d2633; --muted: #5b6b80; --line: #e2e8f0; }
-  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; color: var(--text); background: #f6f8fb; }
-  header { background: var(--ink); color: #fff; padding: 20px 16px; }
-  header h1 { margin: 0 auto; max-width: 760px; font-size: 1.3rem; }
-  nav { max-width: 760px; margin: 12px auto 0; display: flex; flex-wrap: wrap; gap: 8px; }
-  nav a { color: #fff; text-decoration: none; border: 1px solid rgba(255,255,255,.35); border-radius: 8px; padding: 4px 10px; font-size: .9rem; }
-  nav a:hover, nav a:focus { border-color: var(--orange); }
-  main { max-width: 760px; margin: 0 auto; padding: 8px 16px 48px; }
-  section { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 4px 20px 16px; margin-top: 20px; }
-  h2 { color: var(--ink); font-size: 1.25rem; }
-  h3 { font-size: 1rem; margin-bottom: 4px; }
-  p, li { color: var(--text); }
-  .date { color: var(--muted); font-size: .9rem; }
-  a { color: var(--blue); }
-  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 24px 16px; }
+  /* Couleurs de l'appli : bleu nuit, orange, bleu. Polices du système : aucune police externe
+     (une police Google transmettrait l'adresse IP des visiteurs). */
+  :root {
+    color-scheme: light dark;
+    --night: #0f1a2b;
+    --paper: #f3f6fa;
+    --ink: #16233b;
+    --soft: #52627a;
+    --rule: #d9e0ea;
+    --link: #2459c7;
+    --stamp: #ff8a2a;
+    --chip: rgba(36, 89, 199, .09);
+    --sans: "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+    --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, "Noto Serif", serif;
+    --lcd: "Cascadia Mono", "SF Mono", Menlo, Consolas, "Roboto Mono", "Courier New", monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0c1422;
+      --ink: #e4eaf3;
+      --soft: #9aabc3;
+      --rule: #22314a;
+      --link: #86b4ff;
+      --chip: rgba(134, 180, 255, .12);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 1.0625rem/1.72 var(--serif);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  header { background: var(--night); color: #fff; padding: 44px 0 0; }
+  header h1 {
+    max-width: 720px; margin: 0 auto; padding: 0 20px;
+    font: 700 clamp(1.7rem, 5vw, 2.4rem)/1.1 var(--sans);
+    letter-spacing: -.02em;
+  }
+  nav {
+    max-width: 720px; margin: 22px auto 0; padding: 0 20px 18px;
+    display: flex; flex-wrap: wrap; gap: 6px;
+  }
+  nav a {
+    font: 500 .9rem/1 var(--sans); color: #dfe8f6; text-decoration: none;
+    padding: 9px 14px; border-radius: 999px; background: rgba(255, 255, 255, .07);
+  }
+  nav a:hover { background: rgba(255, 138, 42, .22); color: #fff; }
+
+  main { max-width: 720px; margin: 0 auto; padding: 8px 20px 64px; }
+  section { padding-top: 40px; scroll-margin-top: 16px; }
+  section + section { margin-top: 48px; border-top: 1px solid var(--rule); }
+
+  h2 { margin: 0; font: 700 clamp(1.45rem, 4vw, 1.85rem)/1.2 var(--sans); letter-spacing: -.015em; }
+  h3 { margin: 2em 0 .35em; font: 650 1.05rem/1.35 var(--sans); }
+  p { margin: 0 0 .9em; }
+  strong { font-weight: 700; }
+
+  /* La date d'entrée en vigueur, imprimée comme la date des appareils photo argentiques */
+  .date {
+    display: inline-block; margin: 14px 0 6px;
+    font: 500 .82rem/1 var(--lcd); letter-spacing: .08em;
+    color: var(--stamp); background: var(--night);
+    padding: 7px 11px 6px; border-radius: 4px;
+    text-shadow: 0 0 7px rgba(255, 138, 42, .6);
+  }
+
+  /* Chemins de réglages dans l'appli (Paramètres → …) */
+  em { font-style: normal; font-family: var(--sans); font-size: .92em; background: var(--chip); padding: .05em .4em; border-radius: 4px; }
+
+  a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 2px solid var(--stamp); outline-offset: 3px; border-radius: 4px; }
+
+  footer {
+    max-width: 720px; margin: 0 auto; padding: 24px 20px 48px;
+    border-top: 1px solid var(--rule);
+    font: .9rem/1.6 var(--sans); color: var(--soft);
+  }
 </style>
 </head>
 <body>
